@@ -1,0 +1,18 @@
+/* Use these variables in your existing styles in place of fixed colours */
+:root { --bg:#ffffff; --text:#1a1f2b; --muted:#4f5868; --card:#f3f5f8; --border:#d5dae3; --link:#0a58ca; }
+body.dark { --bg:#121722; --text:#e8ebf2; --muted:#aab3c5; --card:#1c2333; --border:#333d54; --link:#8ab4ff; color-scheme:dark; }
+
+body { background:var(--bg); color:var(--text); }
+a { color:var(--link); }
+#theme-toggle, #language-filter { background:var(--card); color:var(--text); border:1px solid var(--border); border-radius:6px; padding:.5rem .8rem; font:inherit; }
+#repo-list { display:grid; grid-template-columns:repeat(auto-fill,minmax(min(16rem,100%),1fr)); gap:1rem; margin-top:1rem; }
+.repo-card { background:var(--card); border:1px solid var(--border); border-radius:8px; padding:1rem; overflow-wrap:anywhere; }
+.repo-card p { color:var(--muted); }
+
+* { box-sizing:border-box; }
+body { margin:0; font-family:system-ui,sans-serif; line-height:1.6; }
+header, main, footer { max-width:60rem; margin:0 auto; padding:1rem; }
+header { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:1rem; border-bottom:1px solid var(--border); }
+nav { display:flex; flex-wrap:wrap; align-items:center; gap:1rem; }
+section { padding:2rem 0; }
+button, select { cursor:pointer; }

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your Name | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <script>
+    try { if (localStorage.getItem('theme') === 'dark') document.body.classList.add('dark'); } catch (e) {}
+  </script>
+
+  <header>
+    <strong>Your Name</strong>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#repos">Repos</a>
+      <a href="#contact">Contact</a>
+      <button type="button" id="theme-toggle">Dark mode</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about">
+      <h1>Hi, I’m Your Name</h1>
+      <p>Write two sentences about what you build and what you’re learning.</p>
+    </section>
+
+    <section id="repos">
+      <h2>My GitHub Repos</h2>
+      <label for="language-filter">Language</label>
+      <select id="language-filter"><option value="">All languages</option></select>
+      <p id="repo-status" role="status">Loading...</p>
+      <div id="repo-list"></div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p><a href="mailto:you@example.com">you@example.com</a></p>
+    </section>
+  </main>
+
+  <footer><p>© 2026 Your Name</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
